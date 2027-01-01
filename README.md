@@ -2,7 +2,7 @@
 
 ## Content
 
-- **Terminal UI** — amber-on-black, scanline overlay, monospace throughout
+- **Dark UI** — cyan-on-black, with result cards and a confidence chart
 - **Confidence threshold slider** — filter results dynamically (sidebar)
 - **Export results** — JSON and CSV download per scan
 - **Session stats** — scan count and total inference time tracked live
@@ -17,5 +17,5 @@ streamlit run app.py
 ```
 
 ## Notes
-- First run downloads the model (~80 MB) once; cached after that
+- First run downloads the BART-large-MNLI model (~1.6 GB) once; cached after that
 - GPU auto-detected if available (CUDA)
